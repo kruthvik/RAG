@@ -20,6 +20,8 @@
 - `main.py` is the main file which should be run to use this pipeline
 -   Enter a query that the AI will respond to using the data from the folder
 
+---
+
 ## Dependencies
 - `ollama`
 - `dotenv`
