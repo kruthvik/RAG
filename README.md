@@ -1,6 +1,6 @@
 #  RAG: Build a RAG System from Local Data
 
-**Folder-RAG** is a lightweight Retrieval-Augmented Generation (RAG) pipeline that automatically indexes and retrieves information from any folder of text-based files. It enables context-aware question answering and summarization using your own local data without no manual preprocessing required.
+**Folder-RAG** is a lightweight Retrieval-Augmented Generation (RAG) pipeline that automatically indexes and retrieves information from any folder of text-based files. It enables context-aware question answering and summarization using your own local data without any manual preprocessing required.
 
 ---
 
