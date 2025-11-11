@@ -11,7 +11,7 @@
 - **RAG Pipeline:** Retrieves the most relevant chunks and feeds them into a Large Language Model (LLM)  
 - **Configurable Models:** Easily switch embedding or LLM models via environment variables  
 - **Persistent Index:** Saves and loads FAISS indices for faster subsequent queries
-- **Completely Local** Can work completely offline and runs purely locally.
+- **Completely Local**: Can work completely offline and runs purely locally.
 
 ---
 
